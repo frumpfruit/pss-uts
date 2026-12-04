@@ -76,10 +76,11 @@ siakad-platform/
 │   │   │   ├── students/         # StudentProfilePage, UserManagementPage
 │   │   │   └── notifications/    # NoticeListPage (Papan Pengumuman Kampus)
 │   │   ├── store/                # AuthContext (Role State & Demo Switcher)
-│   │   ├── services/             # apiService.js, mockServer.js (Stateful Mock Engine)
-│   │   ├── api/                  # client.js (Axios JWT Interceptor)
+│   │   ├── services/             # apiClient.js, apiService.js, mockServer.js
 │   │   ├── constants/            # mockData.js, roles.js, academic.js
 │   │   └── routes/               # AppRoutes.jsx
+│   ├── Dockerfile
+│   ├── nginx.conf
 │   ├── package.json
 │   └── vite.config.js
 │
@@ -95,9 +96,9 @@ siakad-platform/
 │   ├── nginx.conf
 │   └── Dockerfile
 │
-├── infrastructure/               # Database initialization & Docker config
+├── infrastructure/               # Database initialization & migration scripts
 │   ├── postgres/init-databases.sql
-│   └── docker/
+│   └── scripts/                  # check_postgres.py, migrate_all.py
 │
 ├── docker-compose.yml            # Multi-container orchestration
 ├── .env.example
